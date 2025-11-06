@@ -1,0 +1,31 @@
+Deep Learning for Computer Vision Applications
+Neural Networks and Machine Learning Fundamentals
+Natural Language Processing with Transformers
+Reinforcement Learning in Robotics
+Convolutional Neural Networks for Image Classification
+Attention Mechanisms in Sequence-to-Sequence Models
+Transfer Learning for Medical Image Analysis
+Graph Neural Networks for Social Network Analysis
+Generative Adversarial Networks and Their Applications
+Recurrent Neural Networks for Time Series Prediction
+Bayesian Methods for Machine Learning
+Support Vector Machines for Pattern Recognition
+Random Forests and Ensemble Methods
+Dimensionality Reduction Techniques
+Clustering Algorithms and Applications
+Semi-Supervised Learning Methods
+Active Learning Strategies
+Meta-Learning and Few-Shot Learning
+Explainable AI and Model Interpretability
+Adversarial Examples and Robustness
+AutoML and Neural Architecture Search
+Federated Learning for Privacy-Preserving ML
+Edge Computing and On-Device Machine Learning
+Quantum Machine Learning Algorithms
+Causal Inference in Machine Learning
+Multi-Task Learning Frameworks
+Self-Supervised Learning Approaches
+Continual Learning and Lifelong Learning
+Domain Adaptation Techniques
+Zero-Shot and Few-Shot Learning
+

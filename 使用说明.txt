@@ -1,0 +1,40 @@
+## 安装依赖
+
+pip install -r requirements.txt （有的话就不需要了）
+
+## 数据准备
+
+将数据文件放入 data/ 目录：
+- positive_train.txt (正样本，每行一个标题)
+- negative_train.txt (负样本，每行一个标题)
+- test.txt (测试集，格式：标签\t文本)
+
+## 运行
+
+方式1：运行所有模型
+    python main.py
+
+方式2：运行指定模型
+    python main.py --model nb      (朴素贝叶斯)
+    python main.py --model w2v     (Word2Vec+SVM)
+    python main.py --model bert    (BERT)
+
+方式3：Windows快捷启动
+    双击 run.bat
+
+## 输出结果
+
+- models/       训练好的模型文件
+- results/      性能评估指标(JSON)
+- plots/        可视化图表(PNG)
+
+## 参数配置
+
+编辑 config.py 可调整模型参数
+
+## 注意
+
+- 首次运行BERT需要下载预训练模型(约400MB)
+- 建议使用GPU加速BERT训练
+- Python版本要求 3.7+
+

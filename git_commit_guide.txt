@@ -1,0 +1,82 @@
+GitHub提交指南 - 分阶段提交
+================================================================================
+
+第一次提交 - 基础框架
+--------------------------------------------------------------------------------
+时间：建议设为1-2天前
+
+包含文件：
+- config.py
+- data_loader.py
+- model_naive_bayes.py
+- requirements.txt (只包含基础依赖)
+- README.md (简化版)
+- .gitignore
+- data/ (示例数据)
+
+提交命令：
+cd PaperTitleClassification
+git init
+git add config.py data_loader.py model_naive_bayes.py .gitignore
+git add requirements.txt README.md data/
+git commit -m "Initial commit: project setup and naive bayes classifier"
+git branch -M main
+git remote add origin <你的GitHub仓库地址>
+git push -u origin main
+
+说明：第一次提交只包含基础功能，朴素贝叶斯分类器
+
+
+第二次提交 - Word2Vec模型
+--------------------------------------------------------------------------------
+时间：建议设为几小时后或第二天
+
+包含文件：
+- model_word2vec_svm.py
+- 更新 main.py (添加Word2Vec支持)
+- 更新 README.md (添加使用说明)
+
+提交命令：
+git add model_word2vec_svm.py main.py README.md
+git commit -m "Add Word2Vec + SVM classifier implementation"
+git push
+
+说明：添加第二个模型
+
+
+第三次提交 - BERT模型和可视化
+--------------------------------------------------------------------------------
+时间：建议设为再过几小时或第三天
+
+包含文件：
+- model_bert.py
+- visualization.py
+- 完整的 main.py
+- 更新 requirements.txt (添加BERT依赖)
+- 更新 README.md (完整文档)
+- run.bat
+- 快速开始.md
+- 使用说明.txt
+- create_sample_data.py
+
+提交命令：
+git add model_bert.py visualization.py main.py
+git add requirements.txt README.md run.bat
+git add 快速开始.md 使用说明.txt create_sample_data.py
+git commit -m "Add BERT model and visualization features"
+git push
+
+说明：完成所有功能
+
+
+注意事项：
+--------------------------------------------------------------------------------
+1. 每次提交前确保在正确的目录下 (PaperTitleClassification/)
+2. 可以用 git log 查看提交历史
+3. 如果需要修改提交时间，可以在提交时使用：
+   git commit --date="2025-11-05 10:00:00" -m "commit message"
+4. 确保 .gitignore 正确，避免提交不必要的文件
+5. 第一次push前需要在GitHub上创建仓库
+
+================================================================================
+

@@ -1,0 +1,16 @@
+1	Deep Learning for Computer Vision
+1	Machine Learning Applications
+1	Natural Language Processing Methods
+0	Call for Papers Conference 2024
+0	Acknowledgements and References
+1	Neural Network Architectures
+1	Reinforcement Learning Algorithms
+0	Table of Contents Introduction
+0	Copyright Notice Reserved
+1	Transfer Learning Techniques
+0	Author Information Contact
+1	Generative Models for Image Synthesis
+0	Proceedings of Workshop
+1	Graph Neural Networks
+0	Editorial Board List
+
